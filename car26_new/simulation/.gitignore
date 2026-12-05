@@ -1,0 +1,8 @@
+.wsl/
+downloads/
+gongchuang-gazebo-field-2027/
+evidence/
+cad/logistics_car/source/
+cad/logistics_car/meshes/
+cad/logistics_car/*_native.stl
+__pycache__/

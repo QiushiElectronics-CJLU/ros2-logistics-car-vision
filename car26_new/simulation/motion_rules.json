@@ -1,0 +1,63 @@
+{
+  "purpose": "Competition motion requirements; create_car_world loads blue-zone bounds and initial envelope for static departure presets.",
+  "status": "blue_zone_folded_departure_implemented_route_return_enforcement_not_implemented",
+  "source": {
+    "pdf_path": "D:/WeChat/xwechat_files/wxid_1wrjl782ozox12_902f/msg/file/2026-08/2027浙江省工创大赛-智能搬运赛道命题与运行.pdf",
+    "sha256": "6d72252a5a5c4858a4831d9334a6f7cb047ee5be68127148b918b0a9dda29dd1",
+    "reviewed_date": "2026-11-04",
+    "references": {
+      "initial_size_and_folding": 2,
+      "gray_lane_rule": 3,
+      "blue_zone_figure_and_size": 4,
+      "drawn_departure_position": 8,
+      "return_to_drawn_zone": 9
+    }
+  },
+  "map_frame": {
+    "units": "m",
+    "origin": "lower_left",
+    "x_axis": "right",
+    "y_axis": "up_in_map",
+    "field_size_m": [2.4, 2.4],
+    "position_status": "nominal_simulation_coordinates_matching_PDF_figure_not_surveyed"
+  },
+  "blue_zones": [
+    {
+      "id": "start_1",
+      "label": "启停区1",
+      "lower_left_m": [2.1, 2.1],
+      "size_m": [0.3, 0.3],
+      "center_m": [2.25, 2.25]
+    },
+    {
+      "id": "start_2",
+      "label": "启停区2",
+      "lower_left_m": [2.1, 0.0],
+      "size_m": [0.3, 0.3],
+      "center_m": [2.25, 0.15]
+    }
+  ],
+  "mission": {
+    "selected_start_zone": null,
+    "selection_rule": "one_of_the_two_blue_zones_selected_before_each_run",
+    "return_zone_rule": "same_as_selected_start_zone",
+    "other_blue_zone_is_transit_lane": false,
+    "other_blue_zone_transit_policy_status": "conservative_simulation_policy_not_an_explicit_PDF_clause",
+    "after_fully_exiting_start": "gray_lane_only_except_return_into_selected_start_zone",
+    "initial_max_square_side_m_including_arm": 0.3,
+    "initial_max_height_m": 0.4,
+    "arm_unfolding": "allowed_only_after_departure",
+    "initial_yaw_rad": null,
+    "return_yaw_rad": null,
+    "waypoint_route": null
+  },
+  "implementation_notes": [
+    "Blue-zone centers are area references, not automatically robot or lidar poses.",
+    "Initial placement must account for the complete folded vehicle projection and sensor extrinsics.",
+    "Default static departure uses simplified folded geometry in start_1; start_2 is selectable. Extended-arm fixture remains optional.",
+    "West-facing departure yaw is an explicitly chosen simulation test preset, not a measured or competition-mandated yaw.",
+    "No exact initial or return heading is inferred from the field figure.",
+    "Returning to the selected zone does not by itself prove SLAM loop closure or zero trajectory error.",
+    "Future route validation must check vehicle footprint and obstacles, not only the body center."
+  ]
+}

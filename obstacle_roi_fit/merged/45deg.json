@@ -1,0 +1,314 @@
+{
+  "angle_deg": 45,
+  "image_size": [
+    1280,
+    720
+  ],
+  "coordinate_space": "shared image pixels, x right, y down",
+  "vertex_order": "visually counter-clockwise, deterministic top-most start",
+  "method": "convex-hull normalization; minimum-RMS cyclic corner pairing; pointwise mean for two samples; minimum center contraction for conflicting ROIs",
+  "labels": [
+    {
+      "n": 1,
+      "label": "1",
+      "pts": [
+        [
+          642,
+          236
+        ],
+        [
+          647,
+          272
+        ],
+        [
+          886,
+          327
+        ],
+        [
+          956,
+          279
+        ]
+      ],
+      "w": 13206,
+      "source_count": 2,
+      "confidence": "high"
+    },
+    {
+      "n": 2,
+      "label": "2",
+      "pts": [
+        [
+          977,
+          279
+        ],
+        [
+          922,
+          327
+        ],
+        [
+          1278,
+          390
+        ],
+        [
+          1277,
+          323
+        ]
+      ],
+      "w": 20304,
+      "source_count": 2,
+      "confidence": "high"
+    },
+    {
+      "n": 3,
+      "label": "3",
+      "pts": [
+        [
+          634,
+          234
+        ],
+        [
+          366,
+          256
+        ],
+        [
+          452,
+          306
+        ],
+        [
+          638,
+          269
+        ]
+      ],
+      "w": 10975,
+      "source_count": 2,
+      "confidence": "medium"
+    },
+    {
+      "n": 4,
+      "label": "4",
+      "pts": [
+        [
+          788,
+          308
+        ],
+        [
+          670,
+          338
+        ],
+        [
+          868,
+          388
+        ],
+        [
+          959,
+          341
+        ]
+      ],
+      "w": 11440,
+      "source_count": 2,
+      "confidence": "high"
+    },
+    {
+      "n": 5,
+      "label": "6",
+      "pts": [
+        [
+          506,
+          301
+        ],
+        [
+          319,
+          320
+        ],
+        [
+          442,
+          372
+        ],
+        [
+          662,
+          336
+        ]
+      ],
+      "w": 12688,
+      "source_count": 2,
+      "confidence": "high"
+    },
+    {
+      "n": 6,
+      "label": "7",
+      "pts": [
+        [
+          664,
+          341
+        ],
+        [
+          444,
+          374
+        ],
+        [
+          670,
+          441
+        ],
+        [
+          864,
+          392
+        ]
+      ],
+      "w": 20946,
+      "source_count": 2,
+      "confidence": "high"
+    },
+    {
+      "n": 7,
+      "label": "8",
+      "pts": [
+        [
+          888,
+          386
+        ],
+        [
+          684,
+          446
+        ],
+        [
+          1089,
+          591
+        ],
+        [
+          1234,
+          466
+        ]
+      ],
+      "w": 54365,
+      "source_count": 2,
+      "confidence": "high"
+    },
+    {
+      "n": 8,
+      "label": "9",
+      "pts": [
+        [
+          292,
+          263
+        ],
+        [
+          10,
+          286
+        ],
+        [
+          18,
+          360
+        ],
+        [
+          314,
+          315
+        ]
+      ],
+      "w": 18717,
+      "source_count": 2,
+      "confidence": "high"
+    },
+    {
+      "n": 9,
+      "label": "10",
+      "pts": [
+        [
+          434,
+          372
+        ],
+        [
+          124,
+          432
+        ],
+        [
+          272,
+          568
+        ],
+        [
+          665,
+          448
+        ]
+      ],
+      "w": 54314,
+      "source_count": 2,
+      "confidence": "high"
+    }
+  ],
+  "diagnostics": [
+    {
+      "label": "1",
+      "source_count": 2,
+      "corner_pair_rms_px": 49.52,
+      "center_shift_px": 47.26,
+      "confidence": "high"
+    },
+    {
+      "label": "2",
+      "source_count": 2,
+      "corner_pair_rms_px": 45.75,
+      "center_shift_px": 31.27,
+      "confidence": "high"
+    },
+    {
+      "label": "3",
+      "source_count": 2,
+      "corner_pair_rms_px": 82.24,
+      "center_shift_px": 73.55,
+      "confidence": "medium"
+    },
+    {
+      "label": "4",
+      "source_count": 2,
+      "corner_pair_rms_px": 32.39,
+      "center_shift_px": 28.52,
+      "confidence": "high"
+    },
+    {
+      "label": "6",
+      "source_count": 2,
+      "corner_pair_rms_px": 48.43,
+      "center_shift_px": 46.65,
+      "confidence": "high"
+    },
+    {
+      "label": "7",
+      "source_count": 2,
+      "corner_pair_rms_px": 41.63,
+      "center_shift_px": 36.92,
+      "confidence": "high"
+    },
+    {
+      "label": "8",
+      "source_count": 2,
+      "corner_pair_rms_px": 48.08,
+      "center_shift_px": 47.05,
+      "confidence": "high"
+    },
+    {
+      "label": "9",
+      "source_count": 2,
+      "corner_pair_rms_px": 31.96,
+      "center_shift_px": 23.72,
+      "confidence": "high"
+    },
+    {
+      "label": "10",
+      "source_count": 2,
+      "corner_pair_rms_px": 58.84,
+      "center_shift_px": 54.81,
+      "confidence": "high"
+    }
+  ],
+  "topology_cleanup": {
+    "method": "perpendicular-bisector half-plane clipping with 1 px separation",
+    "area_retention": {},
+    "overlaps_before": [],
+    "overlaps_after": []
+  },
+  "missing_labels": [
+    "5",
+    "11",
+    "12",
+    "13"
+  ]
+}

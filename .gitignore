@@ -1,0 +1,26 @@
+# 大体积备份与历史产物（不进入最终版本）
+/artifacts/
+/car26_new/artifacts/
+
+# 仿真大文件（虚拟磁盘、下载包、CAD 原始模型）
+/car26_new/simulation/.wsl/
+/car26_new/simulation/downloads/
+/car26_new/simulation/cad/
+
+# 开发临时目录与工具状态
+/.board-work/
+/.mimosa/
+/.zcode/
+/runs/
+/weights/
+
+# 第三方完整源码（ultralytics 训练环境）
+/ultralytics-8.3.163/
+
+# 旧项目镜像（最终版本以 car26_new 为准）
+/appli/
+
+# Python 缓存与日志
+__pycache__/
+*.py[cod]
+*.log

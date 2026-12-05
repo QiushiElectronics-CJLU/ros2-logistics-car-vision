@@ -1,0 +1,62 @@
+{
+  "extends": "../../../config/board.json",
+  "mission": {
+    "entry": "qr"
+  },
+  "radar": {
+    "enabled": true,
+    "device": "/dev/ttyS1",
+    "extrinsic_calibrated": false
+  },
+  "models": {
+    "object": {
+      "file": "../../../assets/models/yolo11_x5.bin",
+      "classes": "../../../assets/models/classes.name",
+      "class_map": "../../../assets/models/yolo11_x5.classes.json",
+      "native_library": "../../../native/lib/libcar26_bpu.so",
+      "candidate_library": "../../../native/lib/libcar26_candidates.so"
+    },
+    "obstacle": {
+      "file": "../../../assets/models/yolo11_x5_obstacle.bin",
+      "classes": "../../../assets/models/obstacle.names"
+    }
+  },
+  "camera_mapping": {
+    "roi_file": "../../../assets/calibration/merged_runtime.json"
+  },
+  "target_focus": {
+    "native_library": "../../../native/lib/libcar26_focus.so"
+  },
+  "disc_centering": {
+    "method": "outer_edge",
+    "parameter_file": "../../../config/disc.json",
+    "native_library": "../../../native/lib/libcar26_disc.so"
+  },
+  "radar_survey": {
+    "enabled": true,
+    "field_file": "obstacles.json",
+    "native_library": "../../../native/lib/libcar26_radar_geometry.so",
+    "ignore_sensor_translation": true,
+    "gyro": {"device": "/dev/ttyS7", "baudrate": 115200, "gap_s": 0.1, "yaw_sign": 1},
+    "circle": {"minimum_points": 5, "iterations": 128, "tolerance_m": 0.008,
+      "minimum_inlier_ratio": 0.75, "minimum_arc_deg": 35,
+      "minimum_radius_m": 0.01, "maximum_radius_m": 1.0, "cluster_gap_m": 0.12},
+    "localization": {"association_m": 0.15, "maximum_step_m": 0.25,
+      "minimum_pairs": 5, "map_cell_m": 0.03, "maximum_cells": 8192, "maximum_gap_s": 0.5}
+  },
+  "navigation": {
+    "enabled": true,
+    "mode": "dynamic",
+    "pose_source": "radar_gyro",
+    "map_file": "route.json",
+    "pose_file": null,
+    "interval_s": 0.5,
+    "pose_timeout_s": 0.5,
+    "sync_tolerance_s": 0.1,
+    "snap_m": 0.05,
+    "goal_tolerance_m": 0.05,
+    "point_radius_m": 0.03,
+    "memory_cell_m": 0.05,
+    "maximum_observations": 4096
+  }
+}

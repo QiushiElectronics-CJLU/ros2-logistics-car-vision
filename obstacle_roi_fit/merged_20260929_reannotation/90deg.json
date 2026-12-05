@@ -1,0 +1,163 @@
+{
+  "angle_deg": 90,
+  "image_size": [
+    1280,
+    720
+  ],
+  "coordinate_space": "shared image pixels, x right, y down",
+  "vertex_order": "visually counter-clockwise, deterministic top-most start",
+  "method": "convex-hull normalization; minimum-RMS cyclic corner pairing; pointwise mean for two samples; minimum center contraction for conflicting ROIs",
+  "labels": [
+    {
+      "n": 1,
+      "label": "9",
+      "pts": [
+        [
+          562,
+          286
+        ],
+        [
+          890,
+          356
+        ],
+        [
+          1177,
+          362
+        ],
+        [
+          1081,
+          292
+        ]
+      ],
+      "w": 26938,
+      "source_count": 2,
+      "confidence": "high",
+      "topology_mismatch": false
+    },
+    {
+      "n": 2,
+      "label": "10",
+      "pts": [
+        [
+          1000,
+          450
+        ],
+        [
+          1220,
+          636
+        ],
+        [
+          1278,
+          626
+        ],
+        [
+          1278,
+          454
+        ]
+      ],
+      "w": 30402,
+      "source_count": 2,
+      "confidence": "high",
+      "topology_mismatch": false
+    },
+    {
+      "n": 3,
+      "label": "12",
+      "pts": [
+        [
+          562,
+          288
+        ],
+        [
+          493,
+          459
+        ],
+        [
+          1000,
+          453
+        ],
+        [
+          904,
+          360
+        ]
+      ],
+      "w": 55588,
+      "source_count": 2,
+      "confidence": "high",
+      "topology_mismatch": false
+    },
+    {
+      "n": 4,
+      "label": "13",
+      "pts": [
+        [
+          1229,
+          641
+        ],
+        [
+          413,
+          642
+        ],
+        [
+          376,
+          718
+        ],
+        [
+          1278,
+          718
+        ]
+      ],
+      "w": 65716,
+      "source_count": 2,
+      "confidence": "high",
+      "topology_mismatch": false
+    }
+  ],
+  "diagnostics": [
+    {
+      "label": "9",
+      "source_count": 2,
+      "corner_pair_rms_px": 32.21,
+      "center_shift_px": 31.52,
+      "confidence": "high"
+    },
+    {
+      "label": "10",
+      "source_count": 2,
+      "corner_pair_rms_px": 38.75,
+      "center_shift_px": 27.02,
+      "confidence": "high"
+    },
+    {
+      "label": "12",
+      "source_count": 2,
+      "corner_pair_rms_px": 47.22,
+      "center_shift_px": 46.3,
+      "confidence": "high"
+    },
+    {
+      "label": "13",
+      "source_count": 2,
+      "corner_pair_rms_px": 39.9,
+      "center_shift_px": 34.38,
+      "confidence": "high"
+    }
+  ],
+  "topology_cleanup": {
+    "method": "intersection long-axis clipping with 1 px separation; reject overlaps above 10 percent",
+    "area_retention": {},
+    "overlaps_before": [],
+    "overlaps_after": []
+  },
+  "missing_labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "11"
+  ]
+}

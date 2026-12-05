@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "model_sha256": "17d6b91444ffda66b583147c8185ae4c603ef293fc7c54fb849da96bed1a018f",
+  "source": "Same best.pt and output indices; letterbox calibration candidate 5aeee251; official Dequantize removal candidate 17d6b914; 371 image equivalence verified",
+  "blue_semantics": "User confirmed 2026-11-22: blue1 is light blue (0x45), blue2 is dark blue (0x46)",
+  "outputs": [
+    {
+      "index": 0,
+      "source_name": "red1",
+      "label": "redblock"
+    },
+    {
+      "index": 1,
+      "source_name": "yellow1",
+      "label": "yellowblock"
+    },
+    {
+      "index": 2,
+      "source_name": "green1",
+      "label": "greenblock"
+    },
+    {
+      "index": 3,
+      "source_name": "black1",
+      "label": "blackblock"
+    },
+    {
+      "index": 4,
+      "source_name": "blue1",
+      "label": "lightblueblock"
+    },
+    {
+      "index": 5,
+      "source_name": "blue2",
+      "label": "darkblueblock"
+    },
+    {
+      "index": 6,
+      "source_name": "targetOne",
+      "label": "targetOne"
+    },
+    {
+      "index": 7,
+      "source_name": "targetTwo",
+      "label": "targetTwo"
+    },
+    {
+      "index": 8,
+      "source_name": "targetThree",
+      "label": "targetThree"
+    }
+  ]
+}

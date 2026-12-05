@@ -1,0 +1,55 @@
+{
+  "purpose": "Hardware reference plus simulated single-Z adapter contract; no physical serial device is opened.",
+  "model": "HWT101",
+  "model_status": "normalized_from_latest_user_supplied_README_and_product_link_2026-11-04",
+  "previous_model_report": "HWT101CT_superseded_by_latest_materials",
+  "manufacturer": "WitMotion",
+  "source_url": "https://wit-motion.yuque.com/wumwnr/docs/uk56du?singleDoc",
+  "source_access_status": "linked_by_user_url_file_online_document_not_accessible_during_check",
+  "provided_readme": "D:/WeChat/xwechat_files/wxid_1wrjl782ozox12_902f/temp/RWTemp/2026-11/2c3855ea40846a2a4dc1ebfa7ad191f6/README.md",
+  "source_checked_date": "2026-11-04",
+  "measured_quantities": ["z_rotation_angle", "z_angular_velocity"],
+  "provided_protocol_reference": {
+    "source": "uploaded_README_description_of_local_SDK_parser_not_verified_hardware_protocol",
+    "frame_header_hex": "55",
+    "frame_length_bytes": 11,
+    "byte_order": "little_endian_signed_int16",
+    "checksum": "low_8_bits_of_sum_of_bytes_0_through_9",
+    "angular_velocity_frame_type_hex": "52",
+    "angle_frame_type_hex": "53",
+    "angular_velocity_wire_scale_deg_s": 2000,
+    "angle_wire_scale_deg": 180,
+    "wire_scale_divisor": 32768,
+    "scale_status": "parser_reference_not_confirmed_physical_measurement_range"
+  },
+  "actual_device": {
+    "interface_variant": null,
+    "baudrate": 115200,
+    "baudrate_status": "provided_README_completed_configuration_not_live_verified",
+    "output_rate_hz": 100.0,
+    "output_rate_status": "latest_user_confirmed_not_live_verified",
+    "output_axis": "z",
+    "enabled_frame_types": null,
+    "sensor_to_body_rotation": null,
+    "heading_zero_reference": null,
+    "noise_and_bias_measurements": null
+  },
+  "planned_simulation_contract": {
+    "angle_unit": "rad",
+    "angular_velocity_unit": "rad/s",
+    "update_rate_hz": 100.0,
+    "nominal_period_s": 0.01,
+    "body_axes": "x_forward_y_left_z_up",
+    "positive_yaw": "counterclockwise_viewed_from_above",
+    "unavailable_observations": ["roll", "pitch", "linear_acceleration"],
+    "status": "Gazebo_IMU_reduced_to_relative_Z_yaw_and_Z_rate_at_100_Hz_baseline_no_measured_noise_model"
+  },
+  "limitations": [
+    "No HWT101CT specifications are inherited for this HWT101 profile.",
+    "A generic parser supporting acceleration does not establish a physical acceleration output.",
+    "Single-axis output does not establish which frame types are enabled on the device.",
+    "100 Hz has been checked in simulation time only; it does not prove physical device throughput or accuracy.",
+    "No zero-drift assumption or north-referenced absolute heading is inferred.",
+    "CAD housing center does not establish the measurement axis or calibrated sensor origin."
+  ]
+}

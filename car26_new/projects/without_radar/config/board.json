@@ -1,0 +1,51 @@
+{
+  "extends": "../../../config/board.json",
+  "mission": {
+    "entry": "qr"
+  },
+  "radar": {
+    "enabled": false
+  },
+  "models": {
+    "object": {
+      "file": "../../../assets/models/yolo11_x5.bin",
+      "classes": "../../../assets/models/classes.name",
+      "class_map": "../../../assets/models/yolo11_x5.classes.json",
+      "native_library": "../../../native/lib/libcar26_bpu.so",
+      "candidate_library": "../../../native/lib/libcar26_candidates.so"
+    },
+    "obstacle": {
+      "file": "../../../assets/models/yolo11_x5_obstacle.bin",
+      "classes": "../../../assets/models/obstacle.names"
+    }
+  },
+  "camera_mapping": {
+    "roi_file": "../../../assets/calibration/merged_runtime.json"
+  },
+  "target_focus": {
+    "native_library": "../../../native/lib/libcar26_focus.so"
+  },
+  "disc_centering": {
+    "method": "material_angle",
+    "undistort": {"enabled": false, "calibration_file": null},
+    "angle": {"minimum_edge_px": 20.0, "minimum_bottom_gap_px": 1.0},
+    "parameter_file": "../../../config/disc.json",
+    "native_library": "../../../native/lib/libcar26_disc.so"
+  },
+  "navigation": {
+    "enabled": false
+  },
+  "camera_processing": {
+    "black_green_overlap": 0.5
+  },
+  "cameras": {
+    "object": {
+      "lighting_profiles": {
+        "light_unable": {
+          "exposure_time_absolute": 60,
+          "brightness": 136
+        }
+      }
+    }
+  }
+}

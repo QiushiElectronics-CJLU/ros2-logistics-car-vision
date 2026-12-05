@@ -1,0 +1,59 @@
+{
+  "purpose": "User-confirmed real-field constraints and unmeasured calibration requirements; reference metadata only, not an active estimator configuration.",
+  "source": {
+    "kind": "user_statement",
+    "date": "2026-11-07",
+    "scope": "real competition field and deployed vehicle",
+    "not_an_independent_hardware_verification": true
+  },
+  "runtime_consumed": false,
+  "qr_board": {
+    "placement": "within_an_allowed_region_tightly_adjacent_to_the_field",
+    "position_may_vary": true,
+    "allowed_region_m": null,
+    "position_variation_bound_m": null,
+    "variation_axis": "along_field_edge_in_ground_plane",
+    "variation_axis_status": "user_confirmed_not_vertical_height_variation",
+    "current_simulation_bottom_z_m": 0.0,
+    "ground_contact_policy": "board_lower_edge_remains_on_ground_user_confirmed",
+    "absolute_position_surveyed": false,
+    "nominal_simulation_endpoints_are_real_field_truth": false,
+    "localization_requirement": "survey_actual_board_pose_or_jointly_constrain_board_and_vehicle_using_other_independently_known_geometry",
+    "unique_absolute_pose_from_one_unsurveyed_board_is_not_assumed": true
+  },
+  "scan_observability": {
+    "user_confirmed_detectable_object_types": ["qr_board", "ground_placed_material_blocks", "wheels"],
+    "wheels_include_own_vehicle": true,
+    "wheel_scope_status": "user_confirmed_restore_own_wheel_returns_in_simulation",
+    "detection_is_conditional_on_line_of_sight_range_and_sampling": true,
+    "flat_scoring_markings_are_not_vertical_lidar_obstacles": true,
+    "real_scan_height_m": null,
+    "current_nominal_simulation_scan_height_m": 0.017618526144739168,
+    "nominal_simulation_height_is_measured_real_height": false,
+    "current_slam_test_body_occlusion": "wheels_only_latest_user_confirmation_supersedes_fully_disabled_mode",
+    "body_transparent_test_mode_proves_real_blind_spots_absent": false
+  },
+  "lidar_mount": {
+    "real_mount_extends_outside_vehicle": true,
+    "actual_extension_m": null,
+    "actual_pose_body_m_deg": null,
+    "deployment_repeatability_error_m_deg": null,
+    "extrinsic_calibrated": false,
+    "cad_pose_usage": "nominal_simulation_reference_only_not_the_actual_extended_mount_pose",
+    "calibrate_after_final_extension": [
+      "body_reference_origin_and_axes",
+      "sensor_x_y_offset_and_scan_center_height",
+      "sensor_zero_yaw_and_inverted_scan_polarity",
+      "mount_roll_pitch_and_horizontal_plane_assumption",
+      "gyro_z_sign_relative_heading_zero_and_timestamps",
+      "extension_lock_repeatability_and_tolerance"
+    ]
+  },
+  "current_implementation_limits": {
+    "board_matcher": "single_fixed_nominal_board_endpoint_pair_with_confirmation_gate_not_a_region_estimator",
+    "automatic_board_pose_estimation_within_allowed_region": false,
+    "robot_calibration_interface": "sensor_position_body_m_translation_only_sensor_yaw_assumed_zero",
+    "full_extended_mount_rotation_and_uncertainty_support": false,
+    "real_field_three_value_output_requires_further_calibration_and_algorithm_work": true
+  }
+}

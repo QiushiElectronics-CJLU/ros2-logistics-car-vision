@@ -1,0 +1,78 @@
+[
+  {
+    "local_reference": "D:/AIworkplace/RDKx5/GongChuan_vision2026/car26_new/assets/models/yolo11_x5.bin",
+    "board_source": "/root/Monthwu/GongChuang_vision_26/assets/models/yolo11_x5.bin",
+    "destination": "models/yolo11_x5.bin",
+    "sha256": "17d6b91444ffda66b583147c8185ae4c603ef293fc7c54fb849da96bed1a018f",
+    "local_sha256": "17d6b91444ffda66b583147c8185ae4c603ef293fc7c54fb849da96bed1a018f",
+    "size": 10497447,
+    "previous_manifest_sha256": "0af8e289007e0ba883fdd1a6bae6f6a7ec2f0821f850443d6180cc43167dd112",
+    "previous_manifest_size": 3412759,
+    "source": "Validated letterbox recalibration + six Dequantize removal, native hbDNN backend",
+    "previous_manifest_local_reference": "D:\\AIworkplace\\RDKx5\\GongChuan_vision2026\\appli\\dnn\\yolo11_x5.bin",
+    "replaced_model_sha256": "bedffa66d94d8434cade9a42dd3937f135d416857633d632a63a2af71838457f",
+    "deployment_status": "DEPLOYED_NATIVE_RAW_SCORE_0.7_20261125"
+  },
+  {
+    "source": "User supplied semantic class catalog; model output order is defined by yolo11_x5.classes.json",
+    "local_reference": "D:\\AIworkplace\\RDKx5\\GongChuan_vision2026\\car26_new\\assets\\models\\classes.name",
+    "board_source": null,
+    "destination": "models/classes.name",
+    "sha256": "c20b63262477831f3ec033b1aa14746870f07f97475f999ed5d8de1b7161ef77",
+    "local_sha256": "c20b63262477831f3ec033b1aa14746870f07f97475f999ed5d8de1b7161ef77",
+    "size": 104,
+    "previous_source": {
+      "local_reference": "D:\\AIworkplace\\RDKx5\\GongChuan_vision2026\\appli\\dnn\\classes.names",
+      "board_source": "/root/Monthwu/car26_ws/dnn/classes.names",
+      "destination": "models/object.names",
+      "sha256": "592800176bcc28dbe90af88b2cfa0382793c2e42cc69eb5d590b0b84524cc4e1",
+      "local_sha256": "6074638a4f29c449f0b85e82c18080f80c7d7bac8aa8bdda6717a75541dc5968",
+      "size": 71
+    },
+    "role": "semantic_class_catalog"
+  },
+  {
+    "local_reference": "D:\\AIworkplace\\RDKx5\\GongChuan_vision2026\\appli\\framework\\dnn\\yolo11_x5_obstacle.bin",
+    "board_source": "/root/Monthwu/car26_ws/framework/dnn/yolo11_x5_obstacle.bin",
+    "destination": "models/yolo11_x5_obstacle.bin",
+    "sha256": "91f7b1d4999c20b2571b0c205975dde5a427941a7d8602ca8ff7db74a775c6cb",
+    "local_sha256": "91f7b1d4999c20b2571b0c205975dde5a427941a7d8602ca8ff7db74a775c6cb",
+    "size": 10621266
+  },
+  {
+    "local_reference": "D:\\AIworkplace\\RDKx5\\GongChuan_vision2026\\appli\\framework\\dnn\\classes_obstacle.names",
+    "board_source": "/root/Monthwu/car26_ws/framework/dnn/classes_obstacle.names",
+    "destination": "models/obstacle.names",
+    "sha256": "90a7b08f76a1a33dc3e4c9decf39ff93a88918f1f46fd1b3fbf5edd619d77dc6",
+    "local_sha256": "8f9e754b878727ea74eefc0498776c9ebadf5dfb0f68647f5bbe60219b643482",
+    "size": 6
+  },
+  {
+    "local_reference": "D:\\AIworkplace\\RDKx5\\GongChuan_vision2026\\appli\\framework\\dnn\\obstacle_roi\\merged_runtime.json",
+    "board_source": "/root/Monthwu/car26_ws/framework/dnn/obstacle_roi/merged_runtime.json",
+    "destination": "calibration/merged_runtime.json",
+    "sha256": "f33bed4d73bf4803e1d4cc5f05bf26a0f807f8532a190cdfb21ed4b0a4656b55",
+    "local_sha256": "f33bed4d73bf4803e1d4cc5f05bf26a0f807f8532a190cdfb21ed4b0a4656b55",
+    "size": 6034
+  },
+  {
+    "local_reference": "D:\\AIworkplace\\RDKx5\\GongChuan_vision2026\\appli\\framework\\object_camera_color.json",
+    "board_source": "/root/Monthwu/car26_ws/framework/object_camera_color.json",
+    "destination": "calibration/object_camera_color.json",
+    "sha256": "831d7bd75efdd47fd04a5927f4af1a548951c6eea738c8c5cff5d175883b2ce7",
+    "local_sha256": "831d7bd75efdd47fd04a5927f4af1a548951c6eea738c8c5cff5d175883b2ce7",
+    "size": 262
+  },
+  {
+    "source": "Validated letterbox recalibration + six Dequantize removal, native hbDNN backend",
+    "destination": "models/yolo11_x5.classes.json",
+    "model_sha256": "17d6b91444ffda66b583147c8185ae4c603ef293fc7c54fb849da96bed1a018f",
+    "sha256": "6a8bbe1a277f9da7af309199acb6cf06721c3ce1eccd16f2e4d1e2db6697e05d",
+    "size": 1280,
+    "local_sha256": "6a8bbe1a277f9da7af309199acb6cf06721c3ce1eccd16f2e4d1e2db6697e05d",
+    "board_source": "/root/Monthwu/GongChuang_vision_26/assets/models/yolo11_x5.classes.json",
+    "deployment_status": "DEPLOYED_NATIVE_RAW_SCORE_0.7_20261125",
+    "local_reference": "D:/AIworkplace/RDKx5/GongChuan_vision2026/car26_new/assets/models/yolo11_x5.classes.json",
+    "replaced_model_sha256": "bedffa66d94d8434cade9a42dd3937f135d416857633d632a63a2af71838457f"
+  }
+]

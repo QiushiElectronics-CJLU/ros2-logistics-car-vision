@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "model": "opencv_pinhole",
+  "device": "/dev/v4l/by-id/usb-DCXIN_DCXIN_Camera_01.00.000-video-index0",
+  "image_size": [640, 360],
+  "camera_matrix": null,
+  "dist_coeffs": null,
+  "note": "Schema example only. Null parameters deliberately fail validation. Generate real parameters from calibration images; this file is not a working camera calibration."
+}

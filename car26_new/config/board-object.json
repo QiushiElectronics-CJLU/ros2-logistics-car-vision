@@ -1,0 +1,1 @@
+{"extends": "board.json", "mission": {"entry": "object"}, "disc_centering": {"method": "outer_edge"}}
