@@ -1,3 +1,5 @@
+> 本仓库为【比赛复盘】用途。开发主仓库：https://github.com/MonthWU/The-competition
+
 # GongChuan_vision2026
 
 2026-11-22本地工作区已由26GongChuan_vision迁移改名为GongChuan_vision2026。当前修改的源码仍在car26_new/；内部目录名及板端/root/Monthwu/GongChuang_vision_26未改。当前开发先读car26_new/AGENTS.md及其docs/，下文旧入口说明保留供参考。
